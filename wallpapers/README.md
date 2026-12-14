@@ -6,7 +6,8 @@
 
 - Workshop ID: `3016047975`
 - Steam URL: `steam://url/CommunityFilePage/3016047975`
-- Preview: `active/preview.gif`
+- Preview: `active/preview.gif` (192x192)
+- 4K still (3840x2160, extracted from the workshop scene): `active/wallpaper-4k.png`
 - Plugin settings: `wekde/wallpaper/3016047975.json`
 
 ## All subscribed Workshop wallpapers
